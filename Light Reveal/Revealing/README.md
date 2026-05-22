@@ -8,7 +8,7 @@
 ## Overview
 
 The **Revealing** system hides objects in the scene and reveals them only when illuminated by specific spotlights (reveal cones). Objects outside the cone remain invisible (alpha 0); inside the cone, they become visible proportionally to their position within it.
-
+![Reveal Effect Demo](Reveal.gif)
 ---
 
 ## Files
